@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="trip_planner_dashboard">Trip Planner Dashboard</string>
+    <string name="loading_stats">Loading Stats...</string>
+    <string name="create_new_trip_route">Create New Trip Route</string>
+    <string name="view_my_route">View My Route</string>
+</resources>
